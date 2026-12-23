@@ -1,0 +1,52 @@
+name: Test
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_call:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    env:
+      SKIP_REQUIREMENTS_UPDATE: 1
+      ARCHIPELAGO_PATH: ${{ github.workspace }}/Archipelago
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: ArchipelagoMW/Archipelago
+          ref: 0.6.8
+          path: Archipelago
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Install
+        run: pip install -r Archipelago/requirements.txt pytest pytest-subtests lupa
+      - name: Add the world to Archipelago
+        run: cp -r apworld/agadah Archipelago/worlds/
+      - name: Test the mod, the tracker pack and the release files
+        run: pytest tests
+      - name: Test the world
+        working-directory: Archipelago
+        run: pytest worlds/agadah
+
+  installer:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install into an empty game folder
+        shell: powershell
+        run: |
+          $game = Join-Path $env:RUNNER_TEMP 'game'
+          $bin = Join-Path $game 'DiggingGame/Binaries/Win64'
+          New-Item -ItemType Directory -Force $bin | Out-Null
+          New-Item -ItemType File (Join-Path $bin 'DiggingGame-Win64-Shipping.exe') | Out-Null
+          ./mod/install.ps1 -GamePath $game
+          foreach ($file in 'dwmapi.dll', 'ue4ss/UE4SS.dll', 'ue4ss/Mods/AGADAHArchipelago/Scripts/main.lua') {
+            if (-not (Test-Path (Join-Path $bin $file))) { throw "$file is missing" }
+          }

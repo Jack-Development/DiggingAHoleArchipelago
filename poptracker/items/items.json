@@ -1,0 +1,34 @@
+[
+  {
+    "name": "Progressive Digging Tool",
+    "type": "consumable",
+    "img": "images/drill.png",
+    "codes": "drill",
+    "min_quantity": 0,
+    "max_quantity": 6
+  },
+  {
+    "name": "Progressive Inventory",
+    "type": "consumable",
+    "img": "images/inventory.png",
+    "codes": "inventory",
+    "min_quantity": 0,
+    "max_quantity": 6
+  },
+  {
+    "name": "Progressive Battery",
+    "type": "consumable",
+    "img": "images/battery.png",
+    "codes": "battery",
+    "min_quantity": 0,
+    "max_quantity": 6
+  },
+  {
+    "name": "Progressive Jetpack",
+    "type": "consumable",
+    "img": "images/jetpack.png",
+    "codes": "jetpack",
+    "min_quantity": 0,
+    "max_quantity": 6
+  }
+]

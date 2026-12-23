@@ -1,0 +1,17 @@
+{
+  "tracker_default": {
+    "type": "dock",
+    "background": "#201812",
+    "content": [
+      {
+        "type": "itemgrid",
+        "dock": "top",
+        "h_alignment": "center",
+        "item_size": "48,48",
+        "item_margin": "8,6",
+        "rows": [["drill", "inventory", "battery", "jetpack"]]
+      },
+      { "type": "map", "maps": ["hole"] }
+    ]
+  }
+}

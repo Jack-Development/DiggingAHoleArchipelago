@@ -1,0 +1,704 @@
+[
+  {
+    "name": "Shop: Digging Tool",
+    "map_locations": [
+      {
+        "map": "hole",
+        "x": 70,
+        "y": 130
+      }
+    ],
+    "sections": [
+      {
+        "name": "Upgrade 1",
+        "access_rules": [
+          "$owns|drill|1"
+        ]
+      },
+      {
+        "name": "Upgrade 2",
+        "access_rules": [
+          "$owns|drill|2"
+        ]
+      },
+      {
+        "name": "Upgrade 3",
+        "access_rules": [
+          "$owns|drill|3"
+        ]
+      },
+      {
+        "name": "Upgrade 4",
+        "access_rules": [
+          "$owns|drill|4"
+        ]
+      },
+      {
+        "name": "Upgrade 5",
+        "access_rules": [
+          "$owns|drill|5"
+        ]
+      },
+      {
+        "name": "Upgrade 6",
+        "access_rules": [
+          "$owns|drill|6"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Shop: Inventory",
+    "map_locations": [
+      {
+        "map": "hole",
+        "x": 130,
+        "y": 130
+      }
+    ],
+    "sections": [
+      {
+        "name": "Upgrade 1",
+        "access_rules": [
+          "$owns|inventory|1"
+        ]
+      },
+      {
+        "name": "Upgrade 2",
+        "access_rules": [
+          "$owns|inventory|2"
+        ]
+      },
+      {
+        "name": "Upgrade 3",
+        "access_rules": [
+          "$owns|inventory|3"
+        ]
+      },
+      {
+        "name": "Upgrade 4",
+        "access_rules": [
+          "$owns|inventory|4"
+        ]
+      },
+      {
+        "name": "Upgrade 5",
+        "access_rules": [
+          "$owns|inventory|5"
+        ]
+      },
+      {
+        "name": "Upgrade 6",
+        "access_rules": [
+          "$owns|inventory|6"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Shop: Battery",
+    "map_locations": [
+      {
+        "map": "hole",
+        "x": 190,
+        "y": 130
+      }
+    ],
+    "sections": [
+      {
+        "name": "Upgrade 1",
+        "access_rules": [
+          "$owns|battery|1"
+        ]
+      },
+      {
+        "name": "Upgrade 2",
+        "access_rules": [
+          "$owns|battery|2"
+        ]
+      },
+      {
+        "name": "Upgrade 3",
+        "access_rules": [
+          "$owns|battery|3"
+        ]
+      },
+      {
+        "name": "Upgrade 4",
+        "access_rules": [
+          "$owns|battery|4"
+        ]
+      },
+      {
+        "name": "Upgrade 5",
+        "access_rules": [
+          "$owns|battery|5"
+        ]
+      },
+      {
+        "name": "Upgrade 6",
+        "access_rules": [
+          "$owns|battery|6"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Shop: Jetpack",
+    "map_locations": [
+      {
+        "map": "hole",
+        "x": 250,
+        "y": 130
+      }
+    ],
+    "sections": [
+      {
+        "name": "Upgrade 1",
+        "access_rules": [
+          "$owns|jetpack|1"
+        ]
+      },
+      {
+        "name": "Upgrade 2",
+        "access_rules": [
+          "$owns|jetpack|2"
+        ]
+      },
+      {
+        "name": "Upgrade 3",
+        "access_rules": [
+          "$owns|jetpack|3"
+        ]
+      },
+      {
+        "name": "Upgrade 4",
+        "access_rules": [
+          "$owns|jetpack|4"
+        ]
+      },
+      {
+        "name": "Upgrade 5",
+        "access_rules": [
+          "$owns|jetpack|5"
+        ]
+      },
+      {
+        "name": "Upgrade 6",
+        "access_rules": [
+          "$owns|jetpack|6"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Garage Chest",
+    "map_locations": [
+      {
+        "map": "hole",
+        "x": 330,
+        "y": 130
+      }
+    ],
+    "sections": [
+      {
+        "name": "Lock 1",
+        "access_rules": [
+          "$can_dig|20"
+        ]
+      },
+      {
+        "name": "Lock 2",
+        "access_rules": [
+          "$can_dig|45"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "First Stone",
+    "map_locations": [
+      {
+        "map": "hole",
+        "x": 300,
+        "y": 197
+      }
+    ],
+    "sections": [
+      {
+        "name": "Check",
+        "access_rules": [
+          "$can_dig|10"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "First Coal",
+    "map_locations": [
+      {
+        "map": "hole",
+        "x": 345,
+        "y": 214
+      }
+    ],
+    "sections": [
+      {
+        "name": "Check",
+        "access_rules": [
+          "$can_dig|10"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "First Iron",
+    "map_locations": [
+      {
+        "map": "hole",
+        "x": 300,
+        "y": 232
+      }
+    ],
+    "sections": [
+      {
+        "name": "Check",
+        "access_rules": [
+          "$can_dig|10"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "First Copper",
+    "map_locations": [
+      {
+        "map": "hole",
+        "x": 345,
+        "y": 257
+      }
+    ],
+    "sections": [
+      {
+        "name": "Check",
+        "access_rules": [
+          "$can_dig|10"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "First Silver",
+    "map_locations": [
+      {
+        "map": "hole",
+        "x": 300,
+        "y": 318
+      }
+    ],
+    "sections": [
+      {
+        "name": "Check",
+        "access_rules": [
+          "$can_dig|20"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "First Gold",
+    "map_locations": [
+      {
+        "map": "hole",
+        "x": 345,
+        "y": 455
+      }
+    ],
+    "sections": [
+      {
+        "name": "Check",
+        "access_rules": [
+          "$can_dig|40"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "First Platinum",
+    "map_locations": [
+      {
+        "map": "hole",
+        "x": 300,
+        "y": 636
+      }
+    ],
+    "sections": [
+      {
+        "name": "Check",
+        "access_rules": [
+          "$can_dig|60"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "First Diamond",
+    "map_locations": [
+      {
+        "map": "hole",
+        "x": 345,
+        "y": 730
+      }
+    ],
+    "sections": [
+      {
+        "name": "Check",
+        "access_rules": [
+          "$can_dig|70"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Buried Key 1",
+    "map_locations": [
+      {
+        "map": "hole",
+        "x": 440,
+        "y": 343
+      }
+    ],
+    "sections": [
+      {
+        "name": "Check",
+        "access_rules": [
+          "$can_dig|20"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Buried Key 2",
+    "map_locations": [
+      {
+        "map": "hole",
+        "x": 440,
+        "y": 541
+      }
+    ],
+    "sections": [
+      {
+        "name": "Check",
+        "access_rules": [
+          "$can_dig|45"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Moneybag 1",
+    "map_locations": [
+      {
+        "map": "hole",
+        "x": 500,
+        "y": 240
+      }
+    ],
+    "sections": [
+      {
+        "name": "Check",
+        "access_rules": [
+          "$can_dig|10"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Moneybag 2",
+    "map_locations": [
+      {
+        "map": "hole",
+        "x": 500,
+        "y": 533
+      }
+    ],
+    "sections": [
+      {
+        "name": "Check",
+        "access_rules": [
+          "$can_dig|45"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Moneybag 3",
+    "map_locations": [
+      {
+        "map": "hole",
+        "x": 500,
+        "y": 773
+      }
+    ],
+    "sections": [
+      {
+        "name": "Check",
+        "access_rules": [
+          "$can_dig|70"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Cave Crate 1",
+    "map_locations": [
+      {
+        "map": "hole",
+        "x": 660,
+        "y": 490
+      }
+    ],
+    "sections": [
+      {
+        "name": "Check",
+        "access_rules": [
+          "$can_dig|45"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Cave Crate 2",
+    "map_locations": [
+      {
+        "map": "hole",
+        "x": 660,
+        "y": 679
+      }
+    ],
+    "sections": [
+      {
+        "name": "Check",
+        "access_rules": [
+          "$can_dig|70"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Reach 10m",
+    "map_locations": [
+      {
+        "map": "hole",
+        "x": 230,
+        "y": 266
+      }
+    ],
+    "sections": [
+      {
+        "name": "Check",
+        "access_rules": [
+          "$can_dig|10"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Reach 20m",
+    "map_locations": [
+      {
+        "map": "hole",
+        "x": 230,
+        "y": 352
+      }
+    ],
+    "sections": [
+      {
+        "name": "Check",
+        "access_rules": [
+          "$can_dig|20"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Reach 30m",
+    "map_locations": [
+      {
+        "map": "hole",
+        "x": 230,
+        "y": 438
+      }
+    ],
+    "sections": [
+      {
+        "name": "Check",
+        "access_rules": [
+          "$can_dig|30"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Reach 40m",
+    "map_locations": [
+      {
+        "map": "hole",
+        "x": 230,
+        "y": 524
+      }
+    ],
+    "sections": [
+      {
+        "name": "Check",
+        "access_rules": [
+          "$can_dig|40"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Reach 50m",
+    "map_locations": [
+      {
+        "map": "hole",
+        "x": 230,
+        "y": 610
+      }
+    ],
+    "sections": [
+      {
+        "name": "Check",
+        "access_rules": [
+          "$can_dig|50"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Reach 60m",
+    "map_locations": [
+      {
+        "map": "hole",
+        "x": 230,
+        "y": 696
+      }
+    ],
+    "sections": [
+      {
+        "name": "Check",
+        "access_rules": [
+          "$can_dig|60"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Reach 70m",
+    "map_locations": [
+      {
+        "map": "hole",
+        "x": 230,
+        "y": 782
+      }
+    ],
+    "sections": [
+      {
+        "name": "Check",
+        "access_rules": [
+          "$can_dig|70"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Reach 80m",
+    "map_locations": [
+      {
+        "map": "hole",
+        "x": 230,
+        "y": 868
+      }
+    ],
+    "sections": [
+      {
+        "name": "Check",
+        "access_rules": [
+          "$can_dig|80"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Reach 90m",
+    "map_locations": [
+      {
+        "map": "hole",
+        "x": 230,
+        "y": 954
+      }
+    ],
+    "sections": [
+      {
+        "name": "Check",
+        "access_rules": [
+          "$can_dig|90"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Reach 100m",
+    "map_locations": [
+      {
+        "map": "hole",
+        "x": 230,
+        "y": 1040
+      }
+    ],
+    "sections": [
+      {
+        "name": "Check",
+        "access_rules": [
+          "$can_dig|100"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Reach 110m",
+    "map_locations": [
+      {
+        "map": "hole",
+        "x": 230,
+        "y": 1126
+      }
+    ],
+    "sections": [
+      {
+        "name": "Check",
+        "access_rules": [
+          "$can_dig|110"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Treasure at the Bottom",
+    "map_locations": [
+      {
+        "map": "hole",
+        "x": 380,
+        "y": 1169
+      }
+    ],
+    "sections": [
+      {
+        "name": "Goal",
+        "access_rules": [
+          "$can_dig|115"
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,8 @@
+[
+  {
+    "name": "hole",
+    "img": "images/hole.png",
+    "location_size": 26,
+    "location_border_thickness": 2
+  }
+]
